@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gilas Pilipinas Offline</title>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto+Condensed:wght@300;400;700&display=swap');
+      body {
+        margin: 0;
+        font-family: 'Roboto Condensed', 'Arial Narrow', sans-serif;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #f5f7fa 0%, #e8f0f8 100%);
+        color: #1a1a1a;
+      }
+      .panel {
+        padding: 2.5rem;
+        border-radius: 8px;
+        background: #ffffff;
+        text-align: center;
+        max-width: 420px;
+        border: 3px solid #0038a8;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+        position: relative;
+      }
+      .panel::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 6px;
+        background: linear-gradient(90deg, #0038a8 0%, #ffffff 50%, #0038a8 100%);
+      }
+      h1 {
+        font-family: 'Oswald', sans-serif;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        color: #0038a8;
+        text-shadow: 2px 2px 0px rgba(0, 56, 168, 0.2);
+        margin-top: 0;
+      }
+      p {
+        color: #4a4a4a;
+        font-size: 1.1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="panel">
+      <h1>GILAS PILIPINAS</h1>
+      <p>You are offline. Cached basketball training data remains accessible in the app.</p>
+    </div>
+  </body>
+</html>
+

@@ -1,0 +1,17 @@
+{
+  "name": "Gilas Pilipinas",
+  "short_name": "Gilas",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0038a8",
+  "theme_color": "#0038a8",
+  "description": "Gilas Pilipinas basketball training management with real-time updates and offline support.",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ]
+}
+
